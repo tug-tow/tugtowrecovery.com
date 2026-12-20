@@ -116,3 +116,7 @@ section.alt{background:var(--soft)}
  body{padding-bottom:70px}
  .topbar .wrap span.hide-xs{display:none}
 }
+
+/* Stacked area-page H1 */
+.h1-line{display:block}
+.h1-place{font-size:.72em;font-weight:600;margin-top:.15em;color:#e4e6ea}
