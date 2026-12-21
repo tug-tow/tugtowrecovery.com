@@ -93,6 +93,13 @@ section.alt{background:var(--soft)}
 .foot-grid h3{color:#fff;font-size:1rem}
 .foot-grid ul{list-style:none;padding:0;margin:0;columns:2}
 .foot-grid ul li{margin-bottom:6px}
+.foot-grid ul li,.foot-grid ul li a{break-inside:avoid;-webkit-column-break-inside:avoid;page-break-inside:avoid}
+/* Keep each footer area link on one line: one column in the footer lists at every width */
+.foot-grid ul{columns:1}
+/* Between 861px and 1023px the middle footer column is widened so the longest area link fits on one line */
+@media (min-width:861px) and (max-width:1023px){
+ .foot-grid{grid-template-columns:1fr 1.6fr 1fr}
+}
 .foot-logo{width:140px;margin-bottom:10px}
 .legal-line{border-top:1px solid #2a2c30;margin-top:24px;padding-top:16px;font-size:.85rem}
 .mobile-call{display:none}
