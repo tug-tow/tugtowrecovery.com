@@ -127,3 +127,9 @@ section.alt{background:var(--soft)}
 /* Stacked area-page H1 */
 .h1-line{display:block}
 .h1-place{font-size:.72em;font-weight:600;margin-top:.15em;color:#e4e6ea}
+
+/* New town pages: keep each stacked H1 line ("Car Recovery <Town>" / "Van Recovery <Town>") on one line on phones */
+@media (max-width:430px){
+ h1.h1-town{font-size:5.9vw}
+ h1.h1-town .h1-line{white-space:nowrap}
+}
